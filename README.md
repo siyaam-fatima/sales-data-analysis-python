@@ -61,9 +61,9 @@ This project focuses on Exploratory Data Analysis (EDA) of sales data using Pyth
 
 ## Project Files
 
-- [Jupyter Notebook](notebooks/sales_data_analysis.ipynb)
-- [Sales Dataset](data/sales_data.csv)
-- [Project Documentation](documentation/project_guide.pdf)
+- [Jupyter Notebook](sales_data_analysis.ipynb)
+- [Sales Dataset](sales_data.csv.csv)
+- [Project Documentation](project_guide.pdf.pdf)
 
 ## Conclusion
 
