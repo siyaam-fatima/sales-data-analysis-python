@@ -59,11 +59,22 @@ This project focuses on Exploratory Data Analysis (EDA) of sales data using Pyth
 - Prioritise inventory for popular product categories.
 - Focus regional promotions on high-performing states.
 
-## Project Files
+## Data Visualisations
 
-- [Jupyter Notebook](sales_data_analysis.ipynb)
-- [Sales Dataset](sales_data.csv.csv)
-- [Project Documentation](project_guide.pdf.pdf)
+### Gender-wise Sales
+![Gender-wise Sales](images/gender_wise_sales.png)
+
+### Product Category Analysis
+![Product Category](images/product_category_sales.png)
+
+### Profession-wise Sales
+![Profession-wise Sales](images/profession_wise_sales.png)
+
+### State-wise Sales
+![State-wise Sales](images/state_wise_sales.png)
+
+### Top 10 Products
+![Top 10 Products](images/top_10_products.png)
 
 ## Conclusion
 
